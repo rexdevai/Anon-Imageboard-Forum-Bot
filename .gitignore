@@ -1,0 +1,8 @@
+# Credenciales — NUNCA subir al repositorio
+config.php
+
+# Estados de conversación del bot (datos de sesión de usuarios)
+estados/
+
+# Cache de imágenes de Telegram
+*.json
