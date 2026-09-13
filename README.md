@@ -1,6 +1,6 @@
 # AIF Telegram Bot
 
-> Telegram bot for [Anon Imageboard Forum](../anon-imageboard-forum/) — allows creating threads and replies on a WordPress imageboard directly from Telegram, without a browser or login.
+> Telegram bot for [Anon Imageboard Forum](https://github.com/rexdevai/anon-imageboard-forum-public) — allows creating threads and replies on a WordPress imageboard directly from Telegram, without a browser or login.
 
 **Author:** Revdevai  
 **Companion plugin:** Anon Imageboard Forum v1.0.0+  
